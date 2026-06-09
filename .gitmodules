@@ -1,0 +1,27 @@
+[submodule "Linux-Administration/CPU-Analyzer"]
+    path = Linux-Administration/CPU-Analyzer
+    url = git@github.com:SreeDevopsx/CPU-Analyzer.git
+
+[submodule "Linux-Administration/Disk-Usage-Reporter"]
+    path = Linux-Administration/Disk-Usage-Reporter
+    url = git@github.com:SreeDevopsx/Disk-Usage-Reporter.git
+
+[submodule "Linux-Administration/Filesystem-Health-Checker"]
+    path = Linux-Administration/Filesystem-Health-Checker
+    url = git@github.com:SreeDevopsx/Filesystem-Health-Checker.git
+
+[submodule "Linux-Administration/Memory-monitor"]
+    path = Linux-Administration/Memory-monitor
+    url = git@github.com:SreeDevopsx/Memory-monitor.git
+
+[submodule "Linux-Administration/Process-monitor"]
+    path = Linux-Administration/Process-monitor
+    url = git@github.com:SreeDevopsx/Process-monitor.git
+
+[submodule "Linux-Administration/SSH-Audit-Tool"]
+    path = Linux-Administration/SSH-Audit-Tool
+    url = git@github.com:SreeDevopsx/SSH-Audit-Tool.git
+
+[submodule "Linux-Administration/Service-Status-Dashboard"]
+    path = Linux-Administration/Service-Status-Dashboard
+    url = git@github.com:SreeDevopsx/Service-Status-Dashboard.git
